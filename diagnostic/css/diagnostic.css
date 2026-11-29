@@ -1,0 +1,69 @@
+body {
+  font-family: Arial, sans-serif
+  color: #333333;
+  margin: 0;
+}
+
+.entete {
+  background-color: #1a3d6d;
+  color: #1a3d6d;
+  padding: 10px 20px;
+}
+
+.menu {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  list-style: none;
+  padding: 0;
+}
+
+.menu a {
+  color: #ffffff;
+  text-decoration: none;
+}
+
+a:focus {
+  outline: none;
+}
+
+main {
+  padding: 20px;
+}
+
+.liste-produits {
+  list-style: none;
+  padding: 0;
+  gap: 16px;
+}
+
+.produit {
+  display: flex;
+  width: 220px;
+  padding: 20px;
+  border: 2px solid #cccccc;
+}
+
+.produit p {
+  color: #333333;
+  font-size: 14px;
+}
+
+.prix {
+  color: #b00020;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.bouton {
+  display: inline-block;
+  padding: 8px 12px;
+  background-color: #7fa4d6;
+  color: #ffffff;
+}
+
+.pied {
+  backgroud-color: #f0f0f0;
+  padding: 10px 20px;
+  text-align: center;
+}
